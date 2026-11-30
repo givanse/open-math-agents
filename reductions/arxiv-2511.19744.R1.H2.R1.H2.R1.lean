@@ -50,3 +50,4 @@ theorem main : H1 → H2 → OMA.R_arxiv_2511_19744_R1_H2_R1.H2 := by
   · exact h2 n hn h273 hC (by omega)
 
 end OMA.R_arxiv_2511_19744_R1_H2_R1_H2_R1
+
