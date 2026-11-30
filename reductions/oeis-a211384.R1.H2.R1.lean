@@ -47,3 +47,4 @@ theorem main : H1 → H2 → OMA.R_oeis_a211384_R1.H2 := by
   · exact h2 n hn he hp h
 
 end OMA.R_oeis_a211384_R1_H2_R1
+
